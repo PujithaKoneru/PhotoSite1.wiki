@@ -12,7 +12,7 @@ YouTube link: https://www.youtube.com/watch?v=xNMCdZnmR2c&feature=youtu.be
 
 The rails application in this project creates a photo sharing website, which displays pre entered information in database. The project displays all the users, their photos and comments for each photo.
 
-The purpose of the project is two urls:
+The purpose of the project is run two urls:
 
 o	/users/index
 
