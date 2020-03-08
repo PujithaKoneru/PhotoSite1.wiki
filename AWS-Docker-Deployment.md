@@ -17,6 +17,8 @@ https://youtu.be/uctB-Ms0-DU
 ### Discuss how your group discovered how to create a Docker Container and show how it was made
  Firstly, we tried to install docker. Then we found this website link - https://geekylane.com/install-docker-on-aws-ec2-ubuntu-18-04-script-method/ - to install docker on amazon ec2. 
 
+### Demonstration - Screenshots
+
 ### Answer the question: "what happens when an instance stops running?"
 
 When an instance stops running, all the data is lost. In order not to lose our data, we can create an AMI in Amazon S3 i.e re-instance or duplicate our data. It is like we are keeping a copy of our data in S3. So, when an instance stops running, we will still have a copy of our data.
