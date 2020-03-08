@@ -19,6 +19,10 @@ https://youtu.be/uctB-Ms0-DU
 
 ### Demonstration - Screenshots
 
+<img width="1008" alt="Project R2- 1" src="https://user-images.githubusercontent.com/49818828/76157863-10cdca00-60c4-11ea-894f-b1c9069240cc.png">
+
+
+
 ### Answer the question: "what happens when an instance stops running?"
 
 When an instance stops running, all the data is lost. In order not to lose our data, we can create an AMI in Amazon S3 i.e re-instance or duplicate our data. It is like we are keeping a copy of our data in S3. So, when an instance stops running, we will still have a copy of our data.
