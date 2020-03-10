@@ -17,7 +17,7 @@ https://youtu.be/uctB-Ms0-DU
 ## Discuss how your group discovered how to create a Docker Container and show how it was made
  Firstly, we tried to install docker. Then we found this website link - https://geekylane.com/install-docker-on-aws-ec2-ubuntu-18-04-script-method/ - to install docker on amazon ec2. 
 
-## Demonstration - Screenshots
+# Demonstration - Screenshots
 
 ## Launching AWS Instances:
 
