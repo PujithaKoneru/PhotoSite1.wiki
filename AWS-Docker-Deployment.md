@@ -2,10 +2,10 @@
 
 Project is running Successfully
 
-### Project Description 
+## Project Description 
 In this project, I have installed Docker software on ec2, then deployed Project R1(Photosite) into this Docker container and created image for the project and the image is uploaded to the docker hub. I have created EC2 instance on Amazon with the latest version of Ubuntu. Then installed Ruby on Rails onto this instance. Then, I have deployed my rails project PhotoSite on it. Run it by the command - $ sudo docker run -d -p 3000:3000 hh5829/image_name:latest.
 
-### Youtube Url
+## Youtube Url
 
 I made two Videos:
 
@@ -14,38 +14,38 @@ https://youtu.be/SYYohpVZ7e8
 
 https://youtu.be/uctB-Ms0-DU
 
-### Discuss how your group discovered how to create a Docker Container and show how it was made
+## Discuss how your group discovered how to create a Docker Container and show how it was made
  Firstly, we tried to install docker. Then we found this website link - https://geekylane.com/install-docker-on-aws-ec2-ubuntu-18-04-script-method/ - to install docker on amazon ec2. 
 
-### Demonstration - Screenshots
+## Demonstration - Screenshots
 
 Launching AWS Instances:
 
-Screenshot for ssh connection for AWS EC2:
+### Screenshot for ssh connection for AWS EC2:
 
 <img width="1008" alt="Project R2- 1" src="https://user-images.githubusercontent.com/49818828/76157863-10cdca00-60c4-11ea-894f-b1c9069240cc.png">
 
-Screenshot for docker login: 
+### Screenshot for docker login: 
 
 <img width="1028" alt="Project R2 -2" src="https://user-images.githubusercontent.com/49818828/76157871-34911000-60c4-11ea-8ffe-422edc9e9f16.png">
 
-Screenshot for displaying docker images:
+### Screenshot for displaying docker images:
 
 <img width="725" alt="Project R2- 3" src="https://user-images.githubusercontent.com/49818828/76157880-4ecaee00-60c4-11ea-9838-9dc693042ac2.png">
 
-Screenshot for pushing docker images to Docker Hub:
+### Screenshot for pushing docker images to Docker Hub:
 
 <img width="749" alt="Project R2- 4" src="https://user-images.githubusercontent.com/49818828/76157889-5d190a00-60c4-11ea-9107-687233503a94.png">
 
-Screenshot of Docker Hub with pushed image:
+### Screenshot of Docker Hub with pushed image:
 
 <img width="1299" alt="Project R2- 8" src="https://user-images.githubusercontent.com/49818828/76157906-90f42f80-60c4-11ea-8038-c0a261a1c890.png">
 
-Screenshoot for running PhotoSite application with Docker run:
+### Screenshot for running PhotoSite application with Docker run:
 
 <img width="726" alt="Project R2 - 5" src="https://user-images.githubusercontent.com/49818828/76157893-6904cc00-60c4-11ea-9d0b-8fb2b2c2f040.png">
 
-Running the PhotoSite application with public DNS IPV4:
+### Running the PhotoSite application with public DNS IPV4:
 
 <img width="798" alt="Project R2 - 7" src="https://user-images.githubusercontent.com/49818828/76157899-85a10400-60c4-11ea-9976-d83215041c97.png">
 
