@@ -19,7 +19,20 @@ https://youtu.be/uctB-Ms0-DU
 
 ## Demonstration - Screenshots
 
-Launching AWS Instances:
+## Launching AWS Instances:
+
+<img width="1199" alt="Screen Shot 2020-03-07 at 10 51 40 PM" src="https://user-images.githubusercontent.com/49818828/76362222-de97b480-62dd-11ea-8d12-8aa9b98094fe.png">
+
+<img width="692" alt="Screen Shot 2020-03-07 at 10 50 59 PM" src="https://user-images.githubusercontent.com/49818828/76362267-f707cf00-62dd-11ea-8588-8eb4d9d6509f.png">
+
+<img width="1433" alt="Screen Shot 2020-03-07 at 10 50 29 PM" src="https://user-images.githubusercontent.com/49818828/76362287-01c26400-62de-11ea-9bd9-e201c4a91220.png">
+
+<img width="1415" alt="Screen Shot 2020-03-07 at 10 50 02 PM" src="https://user-images.githubusercontent.com/49818828/76362312-0dae2600-62de-11ea-84e7-d2cb039e5adc.png">
+
+<img width="1125" alt="Screen Shot 2020-03-07 at 10 49 31 PM" src="https://user-images.githubusercontent.com/49818828/76362329-19015180-62de-11ea-8058-5450ecd6ecef.png">
+
+<img width="1237" alt="Screen Shot 2020-03-07 at 10 49 19 PM" src="https://user-images.githubusercontent.com/49818828/76362342-24547d00-62de-11ea-87f4-2c13aa72f3bc.png">
+
 
 ### Screenshot for ssh connection for AWS EC2:
 
