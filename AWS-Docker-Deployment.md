@@ -23,15 +23,18 @@ https://youtu.be/uctB-Ms0-DU
 
 ### Navigate to EC2 in AWS console:
 
-<img width="977" alt="Screen Shot 2020-03-07 at 10 48 46 PM" src="https://user-images.githubusercontent.com/49818828/76362490-5fef4700-62de-11ea-8479-5a65e9bac5f1.png">
+<img width="944" alt="Screen Shot 2020-03-07 at 10 48 23 PM" src="https://user-images.githubusercontent.com/49818828/76362514-6aa9dc00-62de-11ea-9e10-89fa8a7111cc.png">
+
 
 ### Click on Launch instance in EC2:
 
-<img width="896" alt="Screen Shot 2020-03-07 at 10 49 02 PM" src="https://user-images.githubusercontent.com/49818828/76362436-4f3ed100-62de-11ea-8b94-d2430ea7581f.png">
+<img width="977" alt="Screen Shot 2020-03-07 at 10 48 46 PM" src="https://user-images.githubusercontent.com/49818828/76362490-5fef4700-62de-11ea-8479-5a65e9bac5f1.png">
+
 
 ### Select Ubuntu server 18.04 LTS:
 
-<img width="944" alt="Screen Shot 2020-03-07 at 10 48 23 PM" src="https://user-images.githubusercontent.com/49818828/76362514-6aa9dc00-62de-11ea-9e10-89fa8a7111cc.png">
+<img width="896" alt="Screen Shot 2020-03-07 at 10 49 02 PM" src="https://user-images.githubusercontent.com/49818828/76362436-4f3ed100-62de-11ea-8b94-d2430ea7581f.png">
+
 
 ### Select General Purpose Free tier eligible:
 
