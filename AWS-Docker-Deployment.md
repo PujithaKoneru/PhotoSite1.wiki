@@ -21,23 +21,35 @@ https://youtu.be/uctB-Ms0-DU
 
 ## Launching AWS Instances:
 
+### Navigate to EC2 in AWS console:
+
+<img width="977" alt="Screen Shot 2020-03-07 at 10 48 46 PM" src="https://user-images.githubusercontent.com/49818828/76362490-5fef4700-62de-11ea-8479-5a65e9bac5f1.png">
+
 ### Click on Launch instance in EC2:
 
 <img width="896" alt="Screen Shot 2020-03-07 at 10 49 02 PM" src="https://user-images.githubusercontent.com/49818828/76362436-4f3ed100-62de-11ea-8b94-d2430ea7581f.png">
 
-
-
-<img width="977" alt="Screen Shot 2020-03-07 at 10 48 46 PM" src="https://user-images.githubusercontent.com/49818828/76362490-5fef4700-62de-11ea-8479-5a65e9bac5f1.png">
+### Select Ubuntu server 18.04 LTS:
 
 <img width="944" alt="Screen Shot 2020-03-07 at 10 48 23 PM" src="https://user-images.githubusercontent.com/49818828/76362514-6aa9dc00-62de-11ea-9e10-89fa8a7111cc.png">
 
+### Select General Purpose Free tier eligible:
+
 <img width="1237" alt="Screen Shot 2020-03-07 at 10 49 19 PM" src="https://user-images.githubusercontent.com/49818828/76362342-24547d00-62de-11ea-87f4-2c13aa72f3bc.png">
+
+### Configure security group and add a port:
 
 <img width="1125" alt="Screen Shot 2020-03-07 at 10 49 31 PM" src="https://user-images.githubusercontent.com/49818828/76362329-19015180-62de-11ea-8058-5450ecd6ecef.png">
 
+### Review and Launch:
+
 <img width="1415" alt="Screen Shot 2020-03-07 at 10 50 02 PM" src="https://user-images.githubusercontent.com/49818828/76362312-0dae2600-62de-11ea-84e7-d2cb039e5adc.png">
 
+### Download the private Key File:
+
 <img width="1433" alt="Screen Shot 2020-03-07 at 10 50 29 PM" src="https://user-images.githubusercontent.com/49818828/76362287-01c26400-62de-11ea-9bd9-e201c4a91220.png">
+
+### CLick on View instances to see all the instances:
 
 <img width="692" alt="Screen Shot 2020-03-07 at 10 50 59 PM" src="https://user-images.githubusercontent.com/49818828/76362267-f707cf00-62dd-11ea-8588-8eb4d9d6509f.png">
 
